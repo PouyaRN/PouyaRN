@@ -37,6 +37,5 @@ For my background, experience, and credentials, see my [LinkedIn](https://linked
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PouyaRN&show_icons=true&bg_color=0A0A0A&title_color=EF4444&text_color=FAFAFA&icon_color=EF4444&border_color=262626&hide_border=false" height="165" alt="PouyaRN GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PouyaRN&layout=compact&bg_color=0A0A0A&title_color=EF4444&text_color=FAFAFA&border_color=262626&hide_border=false" height="165" alt="PouyaRN Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=PouyaRN&background=0A0A0A&border=262626&stroke=262626&ring=EF4444&fire=EF4444&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=EF4444&sideLabels=A3A3A3&dates=A3A3A3&border_radius=0" alt="PouyaRN GitHub Streak" />
 </p>
